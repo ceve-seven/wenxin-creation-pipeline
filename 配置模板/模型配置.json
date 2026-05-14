@@ -1,0 +1,19 @@
+{
+  "当前模型": "deepseek-chat",
+  "API密钥": {
+    "deepseek-chat": "sk-ab86f31ddd94465fbd41bdb8086ef3dc"
+  },
+  "自定义模型": [
+    {
+      "显示名称": "APITest",
+      "模型ID": "api-test",
+      "API地址": "https://test.api",
+      "描述": "自定义模型",
+      "需要API密钥": true,
+      "默认温度": 0.8,
+      "默认最大token": 4000,
+      "默认TopP": 0.9
+    }
+  ],
+  "激活的密钥": "sk-ab86f31ddd94465fbd41bdb8086ef3dc"
+}
